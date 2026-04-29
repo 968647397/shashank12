@@ -1,0 +1,11 @@
+Age,MonthlyIncome,YearsAtCompany,JobSatisfaction,WorkLifeBalance,OverTime,DistanceFromHome,Attrition
+25,3000,2,3,3,Yes,10,Yes
+30,4000,5,4,4,No,5,No
+35,5000,10,5,4,No,8,No
+28,3500,3,2,3,Yes,12,Yes
+40,6000,15,4,5,No,3,No
+32,4500,7,3,3,Yes,7,Yes
+29,3800,4,2,2,Yes,15,Yes
+45,7000,20,5,5,No,2,No
+38,5200,12,4,4,No,6,No
+27,3200,3,3,2,Yes,14,Yes
